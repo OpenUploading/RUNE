@@ -1,0 +1,316 @@
+{
+  "metric": "Arithmetic mean of four per-corpus fixed50 Top10 balanced accuracies",
+  "units": "fraction; multiply by 100 for percent",
+  "corpus_order": [
+    "Sherlock1",
+    "TIMIT",
+    "MOCHATIMIT",
+    "TheMoth"
+  ],
+  "reporting_change_date": "2026-11-13",
+  "selection_note": "Earlier models keep their original VAL selection; joint E7, E9, E11, E12, E13, E14 and E15 use four-corpus mean VAL. E16/E17 each use one converged TRAIN fit without VAL selection. Reporting does not reselect any checkpoint.",
+  "paper": {
+    "joint": {
+      "label": "Paper: Subjects0–32",
+      "source": "https://arxiv.org/pdf/2608.25204#page=7",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.492,
+        "TIMIT": 0.431,
+        "MOCHATIMIT": 0.501,
+        "TheMoth": 0.464
+      },
+      "four_corpus_mean": 0.472,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "subject0_all": {
+      "label": "Paper: Subject0 only, four corpora",
+      "source": "https://arxiv.org/pdf/2608.25204#page=7",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.519,
+        "TIMIT": 0.393,
+        "MOCHATIMIT": 0.436,
+        "TheMoth": 0.399
+      },
+      "four_corpus_mean": 0.43675,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "subject0_sherlock": {
+      "source": "https://arxiv.org/pdf/2608.25204#page=7",
+      "Sherlock1": 0.585
+    },
+    "note": "Means computed here from the four Figure 2 values; not an aggregate reported by the paper."
+  },
+  "joint": {
+    "base2": {
+      "label": "Joint baseline / 2 epochs",
+      "source": "experiments/joint_test/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6486171292876489,
+        "TIMIT": 0.5802087475075092,
+        "MOCHATIMIT": 0.6855570762123181,
+        "TheMoth": 0.4940490038226099
+      },
+      "four_corpus_mean": 0.6021079892075215,
+      "historical_pooled_top10_balanced_accuracy": 0.6289479350875924
+    },
+    "base6": {
+      "label": "Joint baseline / 6 epochs",
+      "source": "experiments/current_checkpoint_test/baseline/after-006/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6593588387917282,
+        "TIMIT": 0.5472213408223471,
+        "MOCHATIMIT": 0.6653143261308584,
+        "TheMoth": 0.5271267386387081
+      },
+      "four_corpus_mean": 0.5997553110959104,
+      "historical_pooled_top10_balanced_accuracy": 0.6297746743965162
+    },
+    "cond2": {
+      "label": "Conditional temporal pooling / 2 epochs",
+      "source": "experiments/structure_test/conditional_temporal/after-002/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6609256659830697,
+        "TIMIT": 0.5569059188002686,
+        "MOCHATIMIT": 0.6978016092330609,
+        "TheMoth": 0.49163091363856226
+      },
+      "four_corpus_mean": 0.6018160269137404,
+      "historical_pooled_top10_balanced_accuracy": 0.6306516105548867
+    },
+    "static2": {
+      "label": "Static temporal pooling / 2 epochs",
+      "source": "experiments/structure_test/channel_static_temporal/after-002/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6429799552089489,
+        "TIMIT": 0.5573409412941146,
+        "MOCHATIMIT": 0.6990512489302813,
+        "TheMoth": 0.5018287408418195
+      },
+      "four_corpus_mean": 0.600300221568791,
+      "historical_pooled_top10_balanced_accuracy": 0.6282628824260929
+    },
+    "static4": {
+      "label": "Static temporal pooling / 4 epochs",
+      "source": "experiments/current_checkpoint_test/channel_static_temporal/after-004/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6570227946560236,
+        "TIMIT": 0.5718813336073398,
+        "MOCHATIMIT": 0.6757333314087347,
+        "TheMoth": 0.5135173505575373
+      },
+      "four_corpus_mean": 0.6045387025574089,
+      "historical_pooled_top10_balanced_accuracy": 0.6296359172081007
+    },
+    "space2": {
+      "label": "Spatial bottleneck / 2 epochs",
+      "source": "experiments/structure_test/spatial_bottleneck/after-002/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6365430533401084,
+        "TIMIT": 0.5390892454137424,
+        "MOCHATIMIT": 0.6652711054626377,
+        "TheMoth": 0.4939214099818592
+      },
+      "four_corpus_mean": 0.5837062035495869,
+      "historical_pooled_top10_balanced_accuracy": 0.603811205987616
+    },
+    "space5": {
+      "label": "Spatial bottleneck / 5 epochs",
+      "source": "experiments/current_checkpoint_test/spatial_bottleneck/after-005/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6312293270543198,
+        "TIMIT": 0.5575686607710602,
+        "MOCHATIMIT": 0.655802660974032,
+        "TheMoth": 0.5124358652702797
+      },
+      "four_corpus_mean": 0.5892591285174229,
+      "historical_pooled_top10_balanced_accuracy": 0.6306328715626817
+    },
+    "e2": {
+      "label": "E2: class-balanced ridge regression",
+      "source": "experiments/test_completion/joint_e2/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.7020471722187043,
+        "TIMIT": 0.5518953810082605,
+        "MOCHATIMIT": 0.6444407882623093,
+        "TheMoth": 0.5500069085272156
+      },
+      "four_corpus_mean": 0.6120975625041224,
+      "historical_pooled_top10_balanced_accuracy": 0.6503851081275813
+    },
+    "e3": {
+      "label": "E3: class-balanced softmax",
+      "source": "experiments/joint_versions/primary/e3/joint_all/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.7058085210899318,
+        "TIMIT": 0.5855295501438471,
+        "MOCHATIMIT": 0.7094642950034991,
+        "TheMoth": 0.5582982223293534
+      },
+      "four_corpus_mean": 0.6397751471416578,
+      "historical_pooled_top10_balanced_accuracy": 0.683590473205664
+    },
+    "e8": {
+      "label": "E8: kernel classification head",
+      "source": "experiments/joint_versions/e8/joint_all/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.717093741257513,
+        "TIMIT": 0.5904133744781709,
+        "MOCHATIMIT": 0.6739220156669239,
+        "TheMoth": 0.5612781831559166
+      },
+      "four_corpus_mean": 0.635676828639631,
+      "historical_pooled_top10_balanced_accuracy": 0.6765976405731214
+    },
+    "e6": {
+      "label": "E6: nonlinear residual classification head",
+      "source": "experiments/joint_e6/v3/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.7081872620024942,
+        "TIMIT": 0.5862966048664299,
+        "MOCHATIMIT": 0.7013370548601299,
+        "TheMoth": 0.5541388878228745
+      },
+      "four_corpus_mean": 0.6374899523879821,
+      "historical_pooled_top10_balanced_accuracy": 0.6798908370427489
+    },
+    "e7": {
+      "label": "E7: intermediate-layer ridge regression",
+      "source": "experiments/joint_e7/fit_v1/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6984613720337272,
+        "TIMIT": 0.5564389715400454,
+        "MOCHATIMIT": 0.64847437387576,
+        "TheMoth": 0.5492289362932115
+      },
+      "four_corpus_mean": 0.6131509134356861,
+      "historical_pooled_top10_balanced_accuracy": 0.643638223408014
+    },
+    "e9": {
+      "label": "E9: contextual BiGRU classification head",
+      "source": "experiments/joint_e9/v3/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6762715815960187,
+        "TIMIT": 0.587514960484812,
+        "MOCHATIMIT": 0.6949057843569411,
+        "TheMoth": 0.5841774411726378
+      },
+      "four_corpus_mean": 0.6357174419026024,
+      "historical_pooled_top10_balanced_accuracy": 0.681974215591389
+    },
+    "e11": {
+      "label": "E11: normalized residual head",
+      "source": "experiments/joint_e11/v1/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6899232952047059,
+        "TIMIT": 0.5815740908608276,
+        "MOCHATIMIT": 0.7037335231732748,
+        "TheMoth": 0.5591066883626288
+      },
+      "four_corpus_mean": 0.6335843994003593,
+      "historical_pooled_top10_balanced_accuracy": 0.6786540754575219
+    },
+    "e12": {
+      "label": "E12: equal-weight cross-layer fusion",
+      "source": "experiments/crosslayer_20261114/evaluation_v2/fixed/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6668877602722894,
+        "TIMIT": 0.5802703925986336,
+        "MOCHATIMIT": 0.7371835482428253,
+        "TheMoth": 0.571079588879011
+      },
+      "four_corpus_mean": 0.6388553224981898,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "e13": {
+      "label": "E13: gated cross-layer fusion",
+      "source": "experiments/crosslayer_20261114/evaluation_v2/gated/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.6835270927725147,
+        "TIMIT": 0.5700731381525728,
+        "MOCHATIMIT": 0.7306421385851719,
+        "TheMoth": 0.5704867530935468
+      },
+      "four_corpus_mean": 0.6386822806509516,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "e14": {
+      "label": "E14: frozen-T5 context readout",
+      "source": "experiments/t5_joint_20261114/evaluation_recovery_v6/stages/test-context/attempt-001/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.7048423375150525,
+        "TIMIT": 0.5872656612549582,
+        "MOCHATIMIT": 0.7094642950034991,
+        "TheMoth": 0.5582982223293534
+      },
+      "four_corpus_mean": 0.6399676290257158,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "e15": {
+      "label": "E15: frozen-T5 target-word readout",
+      "source": "experiments/t5_joint_20261114/evaluation_recovery_v6/stages/test-self/attempt-001/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.707813222838879,
+        "TIMIT": 0.5870920501438471,
+        "MOCHATIMIT": 0.7116633690775732,
+        "TheMoth": 0.5582982223293534
+      },
+      "four_corpus_mean": 0.6412167160974132,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "e16": {
+      "label": "E16: corpus bias",
+      "source": "experiments/corpus_readout_20261114/evaluation_v1/stages/bias/attempt-001/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.709160117838113,
+        "TIMIT": 0.5923161663054632,
+        "MOCHATIMIT": 0.6731886520671987,
+        "TheMoth": 0.5574545903919811
+      },
+      "four_corpus_mean": 0.633029881650689,
+      "historical_pooled_top10_balanced_accuracy": null
+    },
+    "e17": {
+      "label": "E17: corpus-specific linear residual",
+      "source": "experiments/corpus_readout_20261114/evaluation_v1/stages/private/attempt-001/test-result.json",
+      "per_corpus_top10_balanced_accuracy": {
+        "Sherlock1": 0.7103621114491463,
+        "TIMIT": 0.5926209072874489,
+        "MOCHATIMIT": 0.6445502177829409,
+        "TheMoth": 0.5528148004294519
+      },
+      "four_corpus_mean": 0.6250870092372469,
+      "historical_pooled_top10_balanced_accuracy": null
+    }
+  },
+  "e3_vs_paper_joint_pp": {
+    "Sherlock1": 21.380852108993174,
+    "TIMIT": 15.452955014384711,
+    "MOCHATIMIT": 20.846429500349906,
+    "TheMoth": 9.429822232935342
+  },
+  "e3_mean_vs_paper_joint_pp": 16.777514714165786,
+  "e3_mean_vs_matching_base2_pp": 3.766715793413633,
+  "source_sha256": {
+    "experiments/report_20261113/report-data.json": "ca108388cbc7741481840a0945785f2174653034c040d4002bb1d76fdc3db986",
+    "experiments/joint_test/test-result.json": "74570504f5d6364a115b56035ffa865c10ac51e24c9b85e0942d921c99785d9d",
+    "experiments/current_checkpoint_test/baseline/after-006/test-result.json": "9e0ccdcfcd1e9e518a55e6a180ec69d9d6c51fb391924a8358961ed47abc3237",
+    "experiments/structure_test/conditional_temporal/after-002/test-result.json": "5376f2d6ce06f289a814bdf5312fb4f567eeb9bbfd733ec5f3c421e1ad072376",
+    "experiments/structure_test/channel_static_temporal/after-002/test-result.json": "54a5a2cf92588fad169a7559f05eb2b952ac8be1e8b74cefb2ec402df80794dd",
+    "experiments/current_checkpoint_test/channel_static_temporal/after-004/test-result.json": "6a6f8d9004c7962995ffdbf60ac8712f9bdc5c641c1aedf5fbc8acc87dfb4723",
+    "experiments/structure_test/spatial_bottleneck/after-002/test-result.json": "101c1ecda224f2e19e886fecbc7a54d128fd4a6389ca12a1e5ab2118b14f4119",
+    "experiments/current_checkpoint_test/spatial_bottleneck/after-005/test-result.json": "a69d19b5394f2418aced89b869f178d79bcefe5f83f8a3605efcedda037aff31",
+    "experiments/test_completion/joint_e2/test-result.json": "00f7c9d3f82d1b77df77294817597d6618cc8827cad9d1596479a0fcda33a3e8",
+    "experiments/joint_versions/primary/e3/joint_all/test-result.json": "1a8f360233e978f14b25b348a71e2f3c499c85833e8f8ab2d9ca9f4ebf35b8d1",
+    "experiments/joint_versions/e8/joint_all/test-result.json": "6c31a2f3a0c14c5ed150a0160db3410248e217a25ca432c4037e943ed8c06d58",
+    "experiments/joint_e6/v3/test-result.json": "6fb063142c08a395cd1851046656305ca6e6b9336487b65c8d44e99814d76a1e",
+    "experiments/joint_e7/fit_v1/test-result.json": "ac58ecda647ba7252c439d5f1e5c93b30031bc056de540f1f70e1cb948dab59e",
+    "experiments/joint_e9/v3/test-result.json": "e316b44664573c63c529a51e445356af9d2435f17b2ecdab6861a73a8056f979",
+    "experiments/joint_e11/v1/test-result.json": "34d956afdd92d7afb00929ece4771240cd6b0e4eb2b84aa4322f0bd417b52ba9",
+    "experiments/crosslayer_20261114/evaluation_v2/fixed/test-result.json": "218a94712beb86124e1f500ccaf95b9121f3411297dcaf65a1e8e659a5be1e36",
+    "experiments/crosslayer_20261114/evaluation_v2/gated/test-result.json": "2465093d237400aa689c3867f1203a8161e7b696456c24acba54aa70f00a90f7",
+    "experiments/t5_joint_20261114/evaluation_recovery_v6/stages/test-context/attempt-001/test-result.json": "d3f4138dee0ee20e988c6f3db6bd28de6f87c2d85e37f461dd0102c52d57b572",
+    "experiments/t5_joint_20261114/evaluation_recovery_v6/stages/test-self/attempt-001/test-result.json": "a74c10dffc7bda7aab6a89f804d11670a8f1a16cf82197b44c88145073228088",
+    "experiments/corpus_readout_20261114/evaluation_v1/stages/bias/attempt-001/test-result.json": "7c40ba8655fa8e3c35ac0d515280baa7e37c093f3cb0c3e15132c3a9f0ced844",
+    "experiments/corpus_readout_20261114/evaluation_v1/stages/private/attempt-001/test-result.json": "e605fd3e152ff299dd9f24b8b5c9ac3301c0692d2d06213c7318cd837f47e694"
+  }
+}

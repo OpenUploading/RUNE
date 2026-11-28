@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rune-meg"
+version = "0.1.0"
+description = "Word classification from MEG on LibriBrain100: benchmark metric, reference readouts and verifiable results"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Yiqian Yang" }, { name = "Yiqun Duan" }]
+keywords = ["MEG", "brain-to-text", "neural decoding", "LibriBrain100", "MEG-XL"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# `rune verify` and `rune leaderboard` need only the standard library.
+dependencies = []
+
+[project.optional-dependencies]
+readout = ["numpy>=1.26", "scipy>=1.11"]
+figures = ["matplotlib>=3.8", "markdown-it-py>=3.0"]
+dev = ["numpy>=1.26", "scipy>=1.11", "pytest>=8", "ruff>=0.6", "build>=1.2"]
+
+[project.urls]
+Repository = "https://github.com/OpenUploading/RUNE"
+Paper = "https://github.com/OpenUploading/RUNE/blob/main/paper/main.pdf"
+
+[project.scripts]
+rune = "meg2text.cli:main"
+
+[tool.setuptools]
+packages = ["meg2text"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+# Lint maintained code; archived results are fixed evidence.
+include = ["setup.py", "meg2text/**/*.py", "tests/**/*.py", "tools/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

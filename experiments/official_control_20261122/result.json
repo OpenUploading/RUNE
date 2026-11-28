@@ -1,0 +1,32 @@
+{
+  "selected_epoch_zero_based": 1,
+  "validation_metrics": {
+    "loss": 3.4409615967155163,
+    "top10_accuracy_datafit50": 0.5246109962463379,
+    "n_samples_datafit50": 3149,
+    "n_skipped_datafit50": 5446,
+    "balanced_top10_accuracy_datafit50": 0.521913885101676,
+    "mean_cosine_similarity": 0.6419119238853455,
+    "std_cosine_similarity": 0.07503370940685272,
+    "mean_pred_norm": 220.87127685546875,
+    "std_pred_norm": 113.32662200927734,
+    "mean_target_norm": 2482.41259765625
+  },
+  "per_corpus": {
+    "Sherlock1": 0.5753204789273662,
+    "TIMIT": 0.51513593783481,
+    "MOCHATIMIT": 0.5947998340415047,
+    "TheMoth": 0.43646439208605153
+  },
+  "four_corpus_mean": 0.5304301607224331,
+  "fixed_reference_mean": 0.6021079892075215,
+  "fixed_minus_official_percentage_points": 7.167782848508841,
+  "test_rows": 8706,
+  "fixed50_rows": 3172,
+  "evaluation_seed": 42,
+  "evaluation_attention_dropout": "original enabled behavior",
+  "status": "TEST_COMPLETE",
+  "plan_sha256": "06d6b7a3ddbb2238b46d543dadb721855cbc4f6a9e18ddb5c21b300a62f3a4c7",
+  "checkpoint_sha256": "2b1a8143c59c43e3aafa9f9c3bde16f447c1ad60a03ec5f6e06b45b928252120",
+  "predictions_sha256": "123b74a3125b3e435832d4285d4971a29ddd347577e46fc701c91e10ab6edb43"
+}

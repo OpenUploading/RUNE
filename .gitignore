@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+outputs/
+assets/
+.venv/
+.env
+.env.*
+*.key
+*.pem
+.netrc

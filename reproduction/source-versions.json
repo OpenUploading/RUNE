@@ -1,0 +1,10 @@
+{
+  "PNPL": "33aff3fd70a197a47f73a06cb5d1e6b0e1cbfb9b",
+  "MEG-XL": "97da04171d22e8fe4822cfeb3047a57ecf86b318",
+  "model_repo": "pnpl/MEG-XL",
+  "model_revision": "79838987b0fea6bd55bb9b4cccbe1e6f59e97362",
+  "python_version": "3.12.15",
+  "dataset": "pnpl/LibriBrain2",
+  "dataset_revision": "78443d024480c66bf340073c69bef50af8d1d335",
+  "t5_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a"
+}

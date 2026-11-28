@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the preprint below and the LibriBrain100 and MEG-XL papers it builds on."
+title: "Technical Report on RUNE: Beyond Alignment in MEG-to-Text Decoding"
+type: software
+authors:
+  - family-names: Yang
+    given-names: Yiqian
+    affiliation: Uploading Inc
+  - family-names: Duan
+    given-names: Yiqun
+    affiliation: Uploading Inc
+repository-code: "https://github.com/OpenUploading/RUNE"
+date-released: "2026-11-16"
+keywords:
+  - MEG
+  - brain-to-text
+  - neural decoding
+  - LibriBrain100
+preferred-citation:
+  type: unpublished
+  title: "Technical Report on RUNE: Beyond Alignment in MEG-to-Text Decoding"
+  authors:
+    - family-names: Yang
+      given-names: Yiqian
+    - family-names: Duan
+      given-names: Yiqun
+  year: 2026
+  notes: "Preprint draft, Uploading Inc"
+  url: "https://github.com/OpenUploading/RUNE/blob/main/paper/main.pdf"

@@ -1,0 +1,12 @@
+{
+  "status": "TEST_COMPLETE",
+  "metrics": {
+    "by_corpus": {
+      "Sherlock": 0.7103621114491463,
+      "TIMIT": 0.5926209072874489,
+      "MOCHATIMIT": 0.6445502177829409,
+      "TheMoth": 0.5528148004294519
+    },
+    "corpus_mean_top10": 0.6250870092372469
+  }
+}

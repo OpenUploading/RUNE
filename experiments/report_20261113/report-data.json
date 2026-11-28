@@ -1,0 +1,63 @@
+{
+  "paper": {
+    "url": "https://arxiv.org/pdf/2608.25204#page=7",
+    "figure": 2,
+    "pdf_sha256": "69d759e68dd0f51791b02252ce6c9019b04136c79ebf324ff820ffc25cc105b6",
+    "training": "Subject0 + Subjects1-32",
+    "test": "Subject0",
+    "metric": "fixed50 balanced Top10",
+    "per_task": {
+      "Sherlock1": 0.492,
+      "TIMIT": 0.431,
+      "MOCHATIMIT": 0.501,
+      "TheMoth": 0.464
+    },
+    "pooled": null
+  },
+  "joint_versions": {
+    "base2": {
+      "label": "Joint baseline / 2 epochs",
+      "result_file": "experiments/joint_test/test-result.json"
+    },
+    "base6": {
+      "label": "Joint baseline / 6 epochs",
+      "result_file": "experiments/current_checkpoint_test/baseline/after-006/test-result.json"
+    },
+    "cond2": {
+      "label": "Conditional temporal pooling / 2 epochs",
+      "result_file": "experiments/structure_test/conditional_temporal/after-002/test-result.json"
+    },
+    "static2": {
+      "label": "Static temporal pooling / 2 epochs",
+      "result_file": "experiments/structure_test/channel_static_temporal/after-002/test-result.json"
+    },
+    "static4": {
+      "label": "Static temporal pooling / 4 epochs",
+      "result_file": "experiments/current_checkpoint_test/channel_static_temporal/after-004/test-result.json"
+    },
+    "space2": {
+      "label": "Spatial bottleneck / 2 epochs",
+      "result_file": "experiments/structure_test/spatial_bottleneck/after-002/test-result.json"
+    },
+    "space5": {
+      "label": "Spatial bottleneck / 5 epochs",
+      "result_file": "experiments/current_checkpoint_test/spatial_bottleneck/after-005/test-result.json"
+    },
+    "e2": {
+      "label": "E2: class-balanced ridge regression",
+      "result_file": "experiments/test_completion/joint_e2/test-result.json"
+    },
+    "e3": {
+      "label": "E3: class-balanced softmax",
+      "result_file": "experiments/joint_versions/primary/e3/joint_all/test-result.json"
+    },
+    "e8": {
+      "label": "E8: kernel classification head",
+      "result_file": "experiments/joint_versions/e8/joint_all/test-result.json"
+    },
+    "e6": {
+      "label": "E6: nonlinear residual classification head",
+      "result_file": "experiments/joint_e6/v3/test-result.json"
+    }
+  }
+}

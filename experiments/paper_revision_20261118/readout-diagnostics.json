@@ -1,0 +1,772 @@
+{
+  "description": "Diagnostics from archived per-event TEST scores; similarity scores are from the later checkpoint.",
+  "classes_never_ranked_correctly_by_similarity": [
+    "the",
+    "i",
+    "we",
+    "of",
+    "for",
+    "she"
+  ],
+  "auroc": {
+    "similarity": {
+      "macro": 0.7898006353439818,
+      "six_classes": 0.6001262563777957,
+      "other_44_classes": 0.8156653233848256
+    },
+    "squared_loss": {
+      "macro": 0.8067447192569049,
+      "six_classes": 0.7973862991087645,
+      "other_44_classes": 0.8080208674589241
+    },
+    "cross_entropy": {
+      "macro": 0.8081786463283821,
+      "six_classes": 0.7830819068664553,
+      "other_44_classes": 0.8116009289822813
+    }
+  },
+  "top10_hit_rate_of_six_classes": {
+    "similarity": {
+      "the": 0.0,
+      "i": 0.0,
+      "we": 0.0,
+      "of": 0.0,
+      "for": 0.0,
+      "she": 0.0
+    },
+    "squared_loss": {
+      "the": 0.823045267489712,
+      "i": 0.8085106382978723,
+      "we": 0.6530612244897959,
+      "of": 0.7514450867052023,
+      "for": 0.5975609756097561,
+      "she": 0.559322033898305
+    },
+    "cross_entropy": {
+      "the": 0.8251028806584362,
+      "i": 0.7021276595744681,
+      "we": 0.7142857142857143,
+      "of": 0.7803468208092486,
+      "for": 0.6951219512195121,
+      "she": 0.6779661016949152
+    }
+  },
+  "band_means_excluding_six_classes": {
+    "similarity": {
+      "frequent10": 0.7215912929277716,
+      "middle30": 0.6940831920178862,
+      "rare10": 0.7697348484848485
+    },
+    "squared_loss": {
+      "frequent10": 0.6337099179426096,
+      "middle30": 0.5848227589505145,
+      "rare10": 0.8100126262626262
+    },
+    "cross_entropy": {
+      "frequent10": 0.660597403227067,
+      "middle30": 0.6302155556437307,
+      "rare10": 0.8144570707070706
+    }
+  },
+  "band_sizes_excluding_six_classes": {
+    "frequent10": 7,
+    "middle30": 27,
+    "rare10": 10
+  },
+  "events_changing_top10_membership": {
+    "enter": 837,
+    "leave": 186,
+    "events": 3172,
+    "enter_in_six_classes": 734,
+    "leave_in_six_classes": 0,
+    "events_of_six_classes": 943
+  },
+  "similarity_column_mean_rank_low_to_high": {
+    "the": 3,
+    "i": 8,
+    "we": 9,
+    "of": 2,
+    "for": 4,
+    "she": 12,
+    "were": 49
+  },
+  "corrections_keeping_text_embedding_weights": {
+    "similarity": {
+      "mean": 0.5997553110959104,
+      "hit_rate_per_six_class": {
+        "the": 0.0,
+        "i": 0.0,
+        "we": 0.0,
+        "of": 0.0,
+        "for": 0.0,
+        "she": 0.0
+      },
+      "hit_rate_six_classes": 0.0,
+      "hit_rate_other_44_classes": 0.7156530390869503,
+      "nomination_min": 0.0,
+      "nomination_max": 0.4337957124842371
+    },
+    "standardization": {
+      "mean": 0.5712802941307923,
+      "hit_rate_per_six_class": {
+        "the": 0.12962962962962962,
+        "i": 0.11702127659574468,
+        "we": 0.3673469387755102,
+        "of": 0.18497109826589594,
+        "for": 0.2682926829268293,
+        "she": 0.23728813559322035
+      },
+      "hit_rate_six_classes": 0.217424960297805,
+      "hit_rate_other_44_classes": 0.6433917318395657,
+      "nomination_min": 0.1343001261034048,
+      "nomination_max": 0.3105296343001261
+    },
+    "csls_best_on_test": {
+      "setting": 100,
+      "settings": 4,
+      "distinct_top10_rankings": 4,
+      "mean": 0.600874665369586,
+      "hit_rate_per_six_class": {
+        "the": 0.0,
+        "i": 0.0,
+        "we": 0.02040816326530612,
+        "of": 0.011560693641618497,
+        "for": 0.036585365853658534,
+        "she": 0.06779661016949153
+      },
+      "hit_rate_six_classes": 0.02272513882167911,
+      "hit_rate_other_44_classes": 0.7084627955725883,
+      "nomination_min": 0.0015762925598991173,
+      "nomination_max": 0.4634300126103405
+    },
+    "inverted_softmax_best_on_test": {
+      "setting": 200,
+      "settings": 9,
+      "distinct_top10_rankings": 9,
+      "mean": 0.5951099457187305,
+      "hit_rate_per_six_class": {
+        "the": 0.7510288065843621,
+        "i": 0.8297872340425532,
+        "we": 0.42857142857142855,
+        "of": 0.7456647398843931,
+        "for": 0.6951219512195121,
+        "she": 0.4576271186440678
+      },
+      "hit_rate_six_classes": 0.6513002131577194,
+      "hit_rate_other_44_classes": 0.6061010865004179,
+      "nomination_min": 0.028058007566204288,
+      "nomination_max": 0.6097099621689785
+    },
+    "log_prior_best_on_test": {
+      "setting": [
+        50,
+        0.25
+      ],
+      "settings": 15,
+      "distinct_top10_rankings": 13,
+      "mean": 0.6055818390508577,
+      "hit_rate_per_six_class": {
+        "the": 0.0,
+        "i": 0.0,
+        "we": 0.0,
+        "of": 0.0,
+        "for": 0.0,
+        "she": 0.0
+      },
+      "hit_rate_six_classes": 0.0,
+      "hit_rate_other_44_classes": 0.7098250133856735,
+      "nomination_min": 0.0,
+      "nomination_max": 0.562421185372005
+    },
+    "fitted_temperature_and_bias_crossfit": {
+      "splits": 20,
+      "seed": 20261120,
+      "mean": 0.5656998992855189,
+      "hit_rate_six_classes": 0.1664295087259967,
+      "hit_rate_other_44_classes": 0.6422001563996734,
+      "std_of_mean": 0.005382537934995039
+    },
+    "metric_maximizing_offsets_crossfit": {
+      "splits": 5,
+      "mean": 0.5643038880540079,
+      "hit_rate_six_classes": 0.11253447446704543,
+      "hit_rate_other_44_classes": 0.6424598283575358,
+      "std_of_mean": 0.010720906965941716
+    },
+    "fitted_temperature_and_bias_crossfit_sensitivity": {
+      "training_counts_penalty0": 0.5605940243908558,
+      "training_counts_penalty0.0001": 0.5607413685607228,
+      "training_counts_penalty0.001": 0.5656998992855189,
+      "training_counts_penalty0.01": 0.5818575323304065,
+      "training_counts_penalty0.1": 0.595690889487544,
+      "training_counts_penalty1": 0.5997311565065383,
+      "balanced_in_fold_penalty0": 0.5880774401252293,
+      "balanced_in_fold_penalty0.0001": 0.5885077558614744,
+      "balanced_in_fold_penalty0.001": 0.592619287943079,
+      "balanced_in_fold_penalty0.01": 0.5957036408359749,
+      "balanced_in_fold_penalty0.1": 0.5999877588726794,
+      "balanced_in_fold_penalty1": 0.5997190792118523
+    },
+    "metric_maximizing_offsets_in_sample": {
+      "mean": 0.6430590539398402,
+      "hit_rate_per_six_class": {
+        "the": 0.0,
+        "i": 0.0,
+        "we": 0.46938775510204084,
+        "of": 0.0,
+        "for": 0.06097560975609756,
+        "she": 0.05084745762711865
+      },
+      "hit_rate_six_classes": 0.0968684704142095,
+      "hit_rate_other_44_classes": 0.7238958377224172,
+      "nomination_min": 0.0,
+      "nomination_max": 0.5605296343001261
+    },
+    "metric_maximizing_offsets_in_sample_other_starts": {
+      "inverted_softmax_beta100": {
+        "mean": 0.642600786551526,
+        "hit_rate_per_six_class": {
+          "the": 0.0,
+          "i": 0.32978723404255317,
+          "we": 0.20408163265306123,
+          "of": 0.41040462427745666,
+          "for": 0.07317073170731707,
+          "she": 0.288135593220339
+        },
+        "hit_rate_six_classes": 0.21759663598345455,
+        "hit_rate_other_44_classes": 0.69676465011263,
+        "nomination_min": 0.0,
+        "nomination_max": 0.5138713745271122
+      },
+      "inverted_softmax_beta200": {
+        "mean": 0.6401386804105715,
+        "hit_rate_per_six_class": {
+          "the": 0.0,
+          "i": 0.0,
+          "we": 0.5102040816326531,
+          "of": 0.6878612716763006,
+          "for": 0.7073170731707317,
+          "she": 0.4745762711864407
+        },
+        "hit_rate_six_classes": 0.39665978294435433,
+        "hit_rate_other_44_classes": 0.6673747738627772,
+        "nomination_min": 0.0,
+        "nomination_max": 0.5129255989911727
+      },
+      "minus_column_mean": {
+        "mean": 0.6415331485987092,
+        "hit_rate_per_six_class": {
+          "the": 0.33127572016460904,
+          "i": 0.010638297872340425,
+          "we": 0.14285714285714285,
+          "of": 0.017341040462427744,
+          "for": 0.15853658536585366,
+          "she": 0.13559322033898305
+        },
+        "hit_rate_six_classes": 0.1327070011768928,
+        "hit_rate_other_44_classes": 0.7001362875618814,
+        "nomination_min": 0.013871374527112233,
+        "nomination_max": 0.5636822194199244
+      }
+    },
+    "squared_loss_readout": {
+      "mean": 0.6120975625041224,
+      "hit_rate_per_six_class": {
+        "the": 0.823045267489712,
+        "i": 0.8085106382978723,
+        "we": 0.6530612244897959,
+        "of": 0.7514450867052023,
+        "for": 0.5975609756097561,
+        "she": 0.559322033898305
+      },
+      "hit_rate_six_classes": 0.6988242044151073,
+      "hit_rate_other_44_classes": 0.643779776815646,
+      "nomination_min": 0.06431273644388398,
+      "nomination_max": 0.3537200504413619
+    },
+    "cross_entropy_readout": {
+      "mean": 0.6397751471416578,
+      "hit_rate_per_six_class": {
+        "the": 0.8251028806584362,
+        "i": 0.7021276595744681,
+        "we": 0.7142857142857143,
+        "of": 0.7803468208092486,
+        "for": 0.6951219512195121,
+        "she": 0.6779661016949152
+      },
+      "hit_rate_six_classes": 0.7324918547070491,
+      "hit_rate_other_44_classes": 0.6769221030009297,
+      "nomination_min": 0.044136191677175286,
+      "nomination_max": 0.34331651954602777
+    }
+  },
+  "auroc_range_other_classes_change": {
+    "largest_fall": -0.147438330170778,
+    "largest_rise": 0.1458925002629642
+  },
+  "fitted_bias": {
+    "correlation_with_log_training_count": 0.4851367902108864,
+    "six_classes": {
+      "the": 2.450668338031749,
+      "i": 1.1490416776948156,
+      "we": 0.603657393434397,
+      "of": 2.50604561897393,
+      "for": 2.0803390301864506,
+      "she": 2.39760345596509
+    },
+    "min": -3.033348006538575,
+    "max": 2.50604561897393
+  },
+  "per_class": [
+    {
+      "word": "the",
+      "training_events": 41876,
+      "test_events": 486,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.8251028806584362,
+      "auroc_similarity": 0.4028754492889514,
+      "auroc_cross_entropy": 0.859867044176633
+    },
+    {
+      "word": "and",
+      "training_events": 21613,
+      "test_events": 316,
+      "top10_similarity": 0.7943037974683544,
+      "top10_cross_entropy": 0.8037974683544303,
+      "auroc_similarity": 0.8403228379959579,
+      "auroc_cross_entropy": 0.8291515973477999
+    },
+    {
+      "word": "of",
+      "training_events": 18985,
+      "test_events": 173,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.7803468208092486,
+      "auroc_similarity": 0.539757954000081,
+      "auroc_cross_entropy": 0.8355386284830975
+    },
+    {
+      "word": "i",
+      "training_events": 18901,
+      "test_events": 94,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.7021276595744681,
+      "auroc_similarity": 0.5624956797035932,
+      "auroc_cross_entropy": 0.7561382771349177
+    },
+    {
+      "word": "to",
+      "training_events": 18663,
+      "test_events": 176,
+      "top10_similarity": 0.7840909090909091,
+      "top10_cross_entropy": 0.7443181818181818,
+      "auroc_similarity": 0.7897803131447991,
+      "auroc_cross_entropy": 0.7550920166282316
+    },
+    {
+      "word": "a",
+      "training_events": 18101,
+      "test_events": 213,
+      "top10_similarity": 0.9624413145539906,
+      "top10_cross_entropy": 0.9295774647887324,
+      "auroc_similarity": 0.9353385152641658,
+      "auroc_cross_entropy": 0.939961952632773
+    },
+    {
+      "word": "in",
+      "training_events": 13111,
+      "test_events": 127,
+      "top10_similarity": 0.6062992125984252,
+      "top10_cross_entropy": 0.5905511811023622,
+      "auroc_similarity": 0.7315413159561951,
+      "auroc_cross_entropy": 0.7478453124393933
+    },
+    {
+      "word": "that",
+      "training_events": 12776,
+      "test_events": 77,
+      "top10_similarity": 0.4805194805194805,
+      "top10_cross_entropy": 0.44155844155844154,
+      "auroc_similarity": 0.7413297526383148,
+      "auroc_cross_entropy": 0.7054612592577051
+    },
+    {
+      "word": "it",
+      "training_events": 11626,
+      "test_events": 58,
+      "top10_similarity": 0.7241379310344828,
+      "top10_cross_entropy": 0.5,
+      "auroc_similarity": 0.6856465794077913,
+      "auroc_cross_entropy": 0.7257048258144531
+    },
+    {
+      "word": "he",
+      "training_events": 11487,
+      "test_events": 153,
+      "top10_similarity": 0.6993464052287581,
+      "top10_cross_entropy": 0.6143790849673203,
+      "auroc_similarity": 0.763614753619235,
+      "auroc_cross_entropy": 0.7591939502973543
+    },
+    {
+      "word": "was",
+      "training_events": 11419,
+      "test_events": 118,
+      "top10_similarity": 0.6864406779661016,
+      "top10_cross_entropy": 0.635593220338983,
+      "auroc_similarity": 0.8410253848800684,
+      "auroc_cross_entropy": 0.8420743010000777
+    },
+    {
+      "word": "is",
+      "training_events": 7715,
+      "test_events": 53,
+      "top10_similarity": 0.6415094339622641,
+      "top10_cross_entropy": 0.5849056603773585,
+      "auroc_similarity": 0.7931787522609448,
+      "auroc_cross_entropy": 0.7281784800401677
+    },
+    {
+      "word": "had",
+      "training_events": 6953,
+      "test_events": 80,
+      "top10_similarity": 0.6625,
+      "top10_cross_entropy": 0.6375,
+      "auroc_similarity": 0.8055506144890039,
+      "auroc_cross_entropy": 0.7877183053040103
+    },
+    {
+      "word": "my",
+      "training_events": 6110,
+      "test_events": 27,
+      "top10_similarity": 0.5925925925925926,
+      "top10_cross_entropy": 0.5925925925925926,
+      "auroc_similarity": 0.797833127244892,
+      "auroc_cross_entropy": 0.7668492021433198
+    },
+    {
+      "word": "have",
+      "training_events": 6002,
+      "test_events": 37,
+      "top10_similarity": 0.5135135135135135,
+      "top10_cross_entropy": 0.40540540540540543,
+      "auroc_similarity": 0.7592827277037804,
+      "auroc_cross_entropy": 0.687960687960688
+    },
+    {
+      "word": "for",
+      "training_events": 5443,
+      "test_events": 82,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.6951219512195121,
+      "auroc_similarity": 0.6339016496961086,
+      "auroc_cross_entropy": 0.7432828163233088
+    },
+    {
+      "word": "as",
+      "training_events": 5129,
+      "test_events": 47,
+      "top10_similarity": 0.7872340425531915,
+      "top10_cross_entropy": 0.6382978723404256,
+      "auroc_similarity": 0.8197242553191489,
+      "auroc_cross_entropy": 0.7744953191489362
+    },
+    {
+      "word": "at",
+      "training_events": 5056,
+      "test_events": 41,
+      "top10_similarity": 0.7804878048780488,
+      "top10_cross_entropy": 0.5853658536585366,
+      "auroc_similarity": 0.7604287572738391,
+      "auroc_cross_entropy": 0.7199445357596341
+    },
+    {
+      "word": "we",
+      "training_events": 4832,
+      "test_events": 49,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.7142857142857143,
+      "auroc_similarity": 0.7450057832931444,
+      "auroc_cross_entropy": 0.7046207532004156
+    },
+    {
+      "word": "but",
+      "training_events": 4771,
+      "test_events": 39,
+      "top10_similarity": 0.7948717948717948,
+      "top10_cross_entropy": 0.7948717948717948,
+      "auroc_similarity": 0.8746511494676193,
+      "auroc_cross_entropy": 0.8667861556466727
+    },
+    {
+      "word": "this",
+      "training_events": 4489,
+      "test_events": 43,
+      "top10_similarity": 0.8372093023255814,
+      "top10_cross_entropy": 0.8604651162790697,
+      "auroc_similarity": 0.838941039190766,
+      "auroc_cross_entropy": 0.8681130014047136
+    },
+    {
+      "word": "not",
+      "training_events": 4119,
+      "test_events": 33,
+      "top10_similarity": 0.696969696969697,
+      "top10_cross_entropy": 0.6363636363636364,
+      "auroc_similarity": 0.8885188295828628,
+      "auroc_cross_entropy": 0.8946199812717812
+    },
+    {
+      "word": "be",
+      "training_events": 4033,
+      "test_events": 47,
+      "top10_similarity": 0.7021276595744681,
+      "top10_cross_entropy": 0.5957446808510638,
+      "auroc_similarity": 0.7766876595744681,
+      "auroc_cross_entropy": 0.7389208510638298
+    },
+    {
+      "word": "there",
+      "training_events": 3629,
+      "test_events": 38,
+      "top10_similarity": 0.7631578947368421,
+      "top10_cross_entropy": 0.7105263157894737,
+      "auroc_similarity": 0.7846706747724448,
+      "auroc_cross_entropy": 0.8194673025895945
+    },
+    {
+      "word": "him",
+      "training_events": 3596,
+      "test_events": 36,
+      "top10_similarity": 0.8055555555555556,
+      "top10_cross_entropy": 0.75,
+      "auroc_similarity": 0.8494455073696145,
+      "auroc_cross_entropy": 0.8946906887755102
+    },
+    {
+      "word": "all",
+      "training_events": 3353,
+      "test_events": 29,
+      "top10_similarity": 0.41379310344827586,
+      "top10_cross_entropy": 0.6551724137931034,
+      "auroc_similarity": 0.688195991091314,
+      "auroc_cross_entropy": 0.7446652111424402
+    },
+    {
+      "word": "on",
+      "training_events": 3343,
+      "test_events": 62,
+      "top10_similarity": 0.7096774193548387,
+      "top10_cross_entropy": 0.6451612903225806,
+      "auroc_similarity": 0.7678871486360336,
+      "auroc_cross_entropy": 0.7825433046364485
+    },
+    {
+      "word": "so",
+      "training_events": 3116,
+      "test_events": 25,
+      "top10_similarity": 0.68,
+      "top10_cross_entropy": 0.68,
+      "auroc_similarity": 0.8017921830314585,
+      "auroc_cross_entropy": 0.8592945662535748
+    },
+    {
+      "word": "an",
+      "training_events": 3016,
+      "test_events": 16,
+      "top10_similarity": 0.9375,
+      "top10_cross_entropy": 0.875,
+      "auroc_similarity": 0.8042815272496832,
+      "auroc_cross_entropy": 0.8352740811153359
+    },
+    {
+      "word": "she",
+      "training_events": 2904,
+      "test_events": 59,
+      "top10_similarity": 0.0,
+      "top10_cross_entropy": 0.6779661016949152,
+      "auroc_similarity": 0.716721022284896,
+      "auroc_cross_entropy": 0.7990439218803596
+    },
+    {
+      "word": "were",
+      "training_events": 2685,
+      "test_events": 33,
+      "top10_similarity": 0.6060606060606061,
+      "top10_cross_entropy": 0.5151515151515151,
+      "auroc_similarity": 0.6838599438153437,
+      "auroc_cross_entropy": 0.6612895440547559
+    },
+    {
+      "word": "are",
+      "training_events": 2569,
+      "test_events": 50,
+      "top10_similarity": 0.74,
+      "top10_cross_entropy": 0.78,
+      "auroc_similarity": 0.7878283151825752,
+      "auroc_cross_entropy": 0.8038116591928252
+    },
+    {
+      "word": "out",
+      "training_events": 2181,
+      "test_events": 35,
+      "top10_similarity": 0.8285714285714286,
+      "top10_cross_entropy": 0.8285714285714286,
+      "auroc_similarity": 0.827414727446605,
+      "auroc_cross_entropy": 0.8818616512591648
+    },
+    {
+      "word": "very",
+      "training_events": 2092,
+      "test_events": 16,
+      "top10_similarity": 0.875,
+      "top10_cross_entropy": 0.75,
+      "auroc_similarity": 0.9580758871989861,
+      "auroc_cross_entropy": 0.9544122306717364
+    },
+    {
+      "word": "will",
+      "training_events": 2078,
+      "test_events": 10,
+      "top10_similarity": 0.5,
+      "top10_cross_entropy": 0.2,
+      "auroc_similarity": 0.6750158127767236,
+      "auroc_cross_entropy": 0.5275774826059456
+    },
+    {
+      "word": "they",
+      "training_events": 2027,
+      "test_events": 47,
+      "top10_similarity": 0.6170212765957447,
+      "top10_cross_entropy": 0.6382978723404256,
+      "auroc_similarity": 0.790788085106383,
+      "auroc_cross_entropy": 0.7283744680851064
+    },
+    {
+      "word": "do",
+      "training_events": 1934,
+      "test_events": 12,
+      "top10_similarity": 0.6666666666666666,
+      "top10_cross_entropy": 0.3333333333333333,
+      "auroc_similarity": 0.7936972573839662,
+      "auroc_cross_entropy": 0.6886075949367089
+    },
+    {
+      "word": "our",
+      "training_events": 1894,
+      "test_events": 14,
+      "top10_similarity": 0.7857142857142857,
+      "top10_cross_entropy": 0.7857142857142857,
+      "auroc_similarity": 0.7821632136071655,
+      "auroc_cross_entropy": 0.7814394282095358
+    },
+    {
+      "word": "has",
+      "training_events": 1805,
+      "test_events": 14,
+      "top10_similarity": 0.42857142857142855,
+      "top10_cross_entropy": 0.21428571428571427,
+      "auroc_similarity": 0.6640504840314847,
+      "auroc_cross_entropy": 0.547407943544739
+    },
+    {
+      "word": "can",
+      "training_events": 1597,
+      "test_events": 16,
+      "top10_similarity": 0.6875,
+      "top10_cross_entropy": 0.6875,
+      "auroc_similarity": 0.862563371356147,
+      "auroc_cross_entropy": 0.8620088719898605
+    },
+    {
+      "word": "time",
+      "training_events": 1201,
+      "test_events": 15,
+      "top10_similarity": 0.7333333333333333,
+      "top10_cross_entropy": 0.7333333333333333,
+      "auroc_similarity": 0.9541547883011298,
+      "auroc_cross_entropy": 0.9734769295744905
+    },
+    {
+      "word": "am",
+      "training_events": 1112,
+      "test_events": 3,
+      "top10_similarity": 0.6666666666666666,
+      "top10_cross_entropy": 0.6666666666666666,
+      "auroc_similarity": 0.7012727463973913,
+      "auroc_cross_entropy": 0.8471652466603555
+    },
+    {
+      "word": "any",
+      "training_events": 1011,
+      "test_events": 10,
+      "top10_similarity": 0.9,
+      "top10_cross_entropy": 0.9,
+      "auroc_similarity": 0.9290638836179633,
+      "auroc_cross_entropy": 0.9368121442125237
+    },
+    {
+      "word": "think",
+      "training_events": 965,
+      "test_events": 9,
+      "top10_similarity": 0.6666666666666666,
+      "top10_cross_entropy": 0.8888888888888888,
+      "auroc_similarity": 0.9459725295956721,
+      "auroc_cross_entropy": 0.9486071591667545
+    },
+    {
+      "word": "good",
+      "training_events": 915,
+      "test_events": 5,
+      "top10_similarity": 0.6,
+      "top10_cross_entropy": 0.2,
+      "auroc_similarity": 0.7625513103883802,
+      "auroc_cross_entropy": 0.7511840858856963
+    },
+    {
+      "word": "it's",
+      "training_events": 660,
+      "test_events": 16,
+      "top10_similarity": 0.4375,
+      "top10_cross_entropy": 0.9375,
+      "auroc_similarity": 0.7501980354879595,
+      "auroc_cross_entropy": 0.8350562420785805
+    },
+    {
+      "word": "really",
+      "training_events": 455,
+      "test_events": 7,
+      "top10_similarity": 1.0,
+      "top10_cross_entropy": 1.0,
+      "auroc_similarity": 0.9832092078537576,
+      "auroc_cross_entropy": 0.9909726923944934
+    },
+    {
+      "word": "always",
+      "training_events": 374,
+      "test_events": 11,
+      "top10_similarity": 0.8181818181818182,
+      "top10_cross_entropy": 0.8181818181818182,
+      "auroc_similarity": 0.9657473181674384,
+      "auroc_cross_entropy": 0.9794081274625406
+    },
+    {
+      "word": "new",
+      "training_events": 339,
+      "test_events": 7,
+      "top10_similarity": 1.0,
+      "top10_cross_entropy": 1.0,
+      "auroc_similarity": 0.9718799368088468,
+      "auroc_cross_entropy": 0.9570300157977883
+    },
+    {
+      "word": "people",
+      "training_events": 310,
+      "test_events": 8,
+      "top10_similarity": 0.875,
+      "top10_cross_entropy": 1.0,
+      "auroc_similarity": 0.9600979772439949,
+      "auroc_cross_entropy": 0.9799304677623262
+    }
+  ]
+}

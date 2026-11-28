@@ -1,0 +1,15 @@
+{
+  "status": "TEST_COMPLETE",
+  "metrics": {
+    "corpus_mean_top10": 0.6357174419026024,
+    "macro_top10": 0.681974215591389,
+    "per_task_macro_top10": {
+      "MOCHATIMIT": 0.6949057843569411,
+      "Sherlock1": 0.6762715815960187,
+      "TIMIT": 0.587514960484812,
+      "TheMoth": 0.5841774411726378
+    },
+    "fixed50_rows": 3172,
+    "represented_classes": 50
+  }
+}
